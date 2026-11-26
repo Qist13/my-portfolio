@@ -28,7 +28,7 @@ const projects = [
     {
         title: "StrawhatDB",
         description:
-            "A relational database engine built from scratch, with a page-based storage manager, an LRU buffer pool, and B+ tree indexing for fast point and range queries.",
+            "A relational database engine built from scratch, with a page-based storage manager and B+ tree indexing for fast point and range queries.",
         tags: "C++",
         image: StrawhatDB,
         link: "https://github.com/Qist13/strawhatdb",
