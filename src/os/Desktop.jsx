@@ -3,8 +3,9 @@ import { APPS, APP_LIST } from "../apps/registry";
 import Window from "./Window";
 import Taskbar from "./Taskbar";
 import StartMenu from "./StartMenu";
+import DesktopIcons from "./DesktopIcons";
 import { useIsMobile } from "./useIsMobile";
-import { TASKBAR_HEIGHT, initialPlacement, fitToViewport } from "./layout";
+import { initialPlacement, fitToViewport } from "./layout";
 
 const DEFAULT_APP = "about";
 
@@ -24,37 +25,6 @@ function initialWindows() {
     const fromHash = window.location.hash.slice(1);
     const id = APPS[fromHash] ? fromHash : DEFAULT_APP;
     return [newWindow(id, [])];
-}
-
-function DesktopIcon({ app, selected, isMobile, onSelect, onOpen }) {
-    return (
-        <button
-            type="button"
-            className="w-[76px] flex flex-col items-center gap-1 p-1 text-white text-center outline-none cursor-pointer"
-            onClick={(e) => {
-                e.stopPropagation();
-                if (isMobile) onOpen();
-                else onSelect();
-            }}
-            onDoubleClick={onOpen}
-            onKeyDown={(e) => {
-                if (e.key === "Enter") {
-                    e.preventDefault();
-                    onOpen();
-                }
-            }}
-            onFocus={onSelect}
-        >
-            <span className={selected ? "opacity-70 [filter:sepia(1)_hue-rotate(190deg)_saturate(4)]" : ""}>
-                <app.Icon className="w-8 h-8" />
-            </span>
-            <span
-                className={`px-0.5 leading-tight ${selected ? "selected-label" : ""}`}
-            >
-                {app.desktopLabel ?? app.title}
-            </span>
-        </button>
-    );
 }
 
 function Desktop() {
@@ -155,22 +125,13 @@ function Desktop() {
         >
             <h1 className="sr-only">Qi Kun Xia, Software Developer</h1>
 
-            <nav
-                aria-label="Desktop"
-                className="absolute top-0 left-0 p-2 flex flex-col flex-wrap content-start gap-3"
-                style={{ height: `calc(100% - ${TASKBAR_HEIGHT}px)` }}
-            >
-                {APP_LIST.map((app) => (
-                    <DesktopIcon
-                        key={app.id}
-                        app={app}
-                        isMobile={isMobile}
-                        selected={selectedIcon === app.id}
-                        onSelect={() => setSelectedIcon(app.id)}
-                        onOpen={() => openApp(app.id)}
-                    />
-                ))}
-            </nav>
+            <DesktopIcons
+                apps={APP_LIST}
+                isMobile={isMobile}
+                selected={selectedIcon}
+                onSelect={setSelectedIcon}
+                onOpen={openApp}
+            />
 
             {windows.map((win) => {
                 const app = APPS[win.id];
