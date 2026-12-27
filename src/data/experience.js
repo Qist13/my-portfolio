@@ -6,6 +6,7 @@ import ScrawlrLogo from "../assets/logos/scrawlr.png";
 export const experiences = [
     {
         company: "Scrawlr",
+        website: "https://www.scrawlr.com",
         role: "Backend Software Engineering Intern",
         duration: "Jan 2026 - Apr 2026",
         points: [
@@ -17,6 +18,7 @@ export const experiences = [
     },
     {
         company: "Avante IO",
+        website: "https://avante.io",
         role: "Software Engineering Intern",
         duration: "May 2025 - Aug 2025",
         points: [
@@ -27,6 +29,7 @@ export const experiences = [
     },
     {
         company: "Definity",
+        website: "https://www.definityfinancial.com",
         role: "Test Automation Developer Intern",
         duration: "Sept 2024 - Dec 2024",
         points: [
@@ -37,6 +40,7 @@ export const experiences = [
     },
     {
         company: "Dreamschools",
+        website: "https://dreamschools.com",
         role: "Full-Stack Software Developer Intern",
         duration: "Jan 2023 - Aug 2023",
         points: [

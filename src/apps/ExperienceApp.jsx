@@ -43,11 +43,32 @@ function ExperienceApp() {
                         />
                         <div className="min-w-0">
                             <h3 className="text-lg font-bold text-navy">
-                                {job.company}
+                                {job.website ? (
+                                    <a
+                                        href={job.website}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="underline-offset-2 hover:underline"
+                                    >
+                                        {job.company}
+                                    </a>
+                                ) : (
+                                    job.company
+                                )}
                             </h3>
                             <p className="font-bold">{job.role}</p>
                             <p className="text-shade">{job.duration}</p>
                         </div>
+                        {job.website && (
+                            <a
+                                href={job.website}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="btn ml-auto self-start shrink-0"
+                            >
+                                Visit website
+                            </a>
+                        )}
                     </div>
                     <div className="separator mb-3" />
                     <ul className="list-disc pl-5 flex flex-col gap-2 leading-relaxed">
@@ -58,7 +79,10 @@ function ExperienceApp() {
                 </article>
             </div>
             <StatusBar
-                items={[`${experiences.length} object(s)`, job.duration]}
+                items={[
+                    `${experiences.length} object(s)`,
+                    job.website?.replace(/^https?:\/\/(www\.)?/, "") ?? job.duration,
+                ]}
             />
         </>
     );
