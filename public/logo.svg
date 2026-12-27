@@ -1,4 +1,17 @@
-<?xml version="1.0" encoding="utf-8"?><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
-<svg width="800px" height="800px" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path fill-rule="evenodd" clip-rule="evenodd" d="M15 1H1V15H15V1ZM6 5L7.41421 6.41421L5.82843 8L7.41421 9.58579L6 11L3 8L6 5ZM10 5L8.58579 6.41421L10.1716 8L8.58579 9.58579L10 11L13 8L10 5Z" fill="#000000"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16" shape-rendering="crispEdges">
+  <rect x="0" y="0" width="16" height="12" fill="#000"/>
+  <rect x="1" y="1" width="14" height="10" fill="#c0c0c0"/>
+  <rect x="1" y="1" width="14" height="1" fill="#fff"/>
+  <rect x="1" y="1" width="1" height="10" fill="#fff"/>
+  <rect x="2" y="2" width="12" height="8" fill="#808080"/>
+  <rect x="3" y="3" width="11" height="7" fill="#008080"/>
+  <rect x="4" y="4" width="1" height="1" fill="#fff"/>
+  <rect x="5" y="5" width="1" height="1" fill="#fff"/>
+  <rect x="4" y="6" width="1" height="1" fill="#fff"/>
+  <rect x="7" y="7" width="3" height="1" fill="#fff"/>
+  <rect x="5" y="12" width="6" height="2" fill="#000"/>
+  <rect x="6" y="12" width="4" height="1" fill="#808080"/>
+  <rect x="2" y="13" width="12" height="3" fill="#000"/>
+  <rect x="3" y="14" width="10" height="1" fill="#c0c0c0"/>
+  <rect x="11" y="14" width="1" height="1" fill="#00c000"/>
 </svg>
