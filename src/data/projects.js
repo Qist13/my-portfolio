@@ -1,4 +1,3 @@
-import ProjectCard from "./ProjectCard";
 import WATtoEat from "../assets/images/wat-to-eat.webp";
 import Chess from "../assets/images/chess.png";
 import RainbowRenderer from "../assets/images/rainbow-renderer.png";
@@ -8,7 +7,7 @@ import MomentrClipper from "../assets/images/momentr.webp";
 import Momentr from "../assets/images/momentr-icon.webp";
 import StrawhatDB from "../assets/images/strawhatdb.svg";
 
-const projects = [
+export const projects = [
     {
         title: "Momentr",
         description:
@@ -74,18 +73,3 @@ const projects = [
         link: "https://github.com/Qist13/Chess",
     },
 ];
-
-function Projects() {
-    return (
-        <div className="flex flex-col gap-8 text-accent text-3xl">
-            Projects
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {projects.map((project) => (
-                    <ProjectCard key={project.title} project={project} />
-                ))}
-            </div>
-        </div>
-    );
-}
-
-export default Projects;

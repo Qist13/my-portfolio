@@ -1,10 +1,9 @@
-import ExperienceCard from "./ExperienceCard";
 import DreamschoolsLogo from "../assets/logos/dreamschools.png";
 import DefinityLogo from "../assets/logos/definity.png";
 import AvanteIOLogo from "../assets/logos/avante-io.png";
 import ScrawlrLogo from "../assets/logos/scrawlr.png";
 
-const experiences = [
+export const experiences = [
     {
         company: "Scrawlr",
         role: "Backend Software Engineering Intern",
@@ -47,19 +46,3 @@ const experiences = [
         logo: DreamschoolsLogo,
     },
 ];
-
-function Experience() {
-    return (
-        <div className="text-accent text-3xl">
-            Experience
-            {experiences.map((experience) => (
-                <ExperienceCard
-                    key={experience.company}
-                    experience={experience}
-                />
-            ))}
-        </div>
-    );
-}
-
-export default Experience;
