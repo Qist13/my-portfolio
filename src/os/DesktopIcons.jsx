@@ -190,7 +190,7 @@ function DesktopIcons({ apps, isMobile, selected, onSelect, onOpen }) {
                             <app.Icon className="w-8 h-8" />
                         </span>
                         <span
-                            className={`px-0.5 leading-tight ${isSelected ? "selected-label" : ""}`}
+                            className={`px-0.5 leading-tight ${isSelected ? "selected-label" : "[text-shadow:1px_1px_0_#000]"}`}
                         >
                             {app.desktopLabel ?? app.title}
                         </span>

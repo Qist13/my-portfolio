@@ -4,6 +4,7 @@ import Window from "./Window";
 import Taskbar from "./Taskbar";
 import StartMenu from "./StartMenu";
 import DesktopIcons from "./DesktopIcons";
+import Wallpaper from "./Wallpaper";
 import { useIsMobile } from "./useIsMobile";
 import { initialPlacement, fitToViewport } from "./layout";
 
@@ -123,6 +124,7 @@ function Desktop() {
             className="fixed inset-0 bg-desk overflow-hidden select-none"
             onClick={() => setSelectedIcon(null)}
         >
+            <Wallpaper />
             <h1 className="sr-only">Qi Kun Xia, Software Developer</h1>
 
             <DesktopIcons
