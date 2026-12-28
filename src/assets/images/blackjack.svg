@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#0f5a36"/>
+  <ellipse cx="320" cy="380" rx="300" ry="120" fill="none" stroke="#e8bf5e" stroke-width="4" opacity="0.5"/>
+  <g transform="rotate(-12 270 190)">
+    <rect x="200" y="80" width="140" height="200" rx="12" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
+    <text x="216" y="122" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#1a1a1a">A</text>
+    <text x="270" y="205" font-family="Georgia, serif" font-size="80" fill="#1a1a1a" text-anchor="middle">♠</text>
+  </g>
+  <g transform="rotate(10 370 190)">
+    <rect x="300" y="80" width="140" height="200" rx="12" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
+    <text x="316" y="122" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#c8453b">K</text>
+    <text x="370" y="205" font-family="Georgia, serif" font-size="80" fill="#c8453b" text-anchor="middle">♥</text>
+  </g>
+  <text x="320" y="335" font-family="Courier New, monospace" font-size="28" font-weight="bold" fill="#f3d27a" text-anchor="middle">21</text>
+</svg>

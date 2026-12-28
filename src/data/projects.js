@@ -6,6 +6,7 @@ import HSIntellect from "../assets/images/hsintellect.webp";
 import MomentrClipper from "../assets/images/momentr.webp";
 import Momentr from "../assets/images/momentr-icon.webp";
 import StrawhatDB from "../assets/images/strawhatdb.svg";
+import Blackjack from "../assets/images/blackjack.svg";
 
 export const projects = [
     {
@@ -71,5 +72,12 @@ export const projects = [
         tags: "C++",
         image: Chess,
         link: "https://github.com/Qist13/Chess",
+    },
+    {
+        title: "Blackjack",
+        description: "A CLI-based blackjack game",
+        tags: "Python",
+        image: Blackjack,
+        link: "https://github.com/Qist13/blackjack",
     },
 ];
